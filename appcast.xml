@@ -3,6 +3,40 @@
     <channel>
         <title>Rayto</title>
         <item>
+            <title>0.18.36</title>
+            <pubDate>Mon, 14 Dec 2026 23:58:52 +0100</pubDate>
+            <sparkle:version>0.18.36</sparkle:version>
+            <sparkle:shortVersionString>0.18.36</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's new in 0.18.36</h2>
+<ul>
+<li><strong>The R is Rayto&#x27;s mark</strong> — the app icon is the R from the Rayto film, and the menu bar, the Universal menu&#x27;s centre and Setup show the same R.</li>
+<li><strong>Setup has the website&#x27;s look</strong> — the Setup pages and the Discover tours now wear rayto.app&#x27;s warm black, its serif titles and its round button. Setup is dark on every Mac.</li>
+<li><strong>The film&#x27;s key in every lesson</strong> — the small films in Setup, in the tours and in Settings now draw the key you saw in the Rayto film: soft and black, seen from the front, with a blue rim while it is held. The arrow keys are a Mac&#x27;s half-height keys.</li>
+<li><strong>A new Welcome window</strong> — Setup and the Discover tours have a new layout. A picture runs across the top of every page: the Rayto film on the first, the lesson&#x27;s small film on the others. Under it stand the title, one card with what the page asks of you, and the footer, where dots show which page you are on. <strong>Skip</strong> now takes you to the last page instead of closing the window.</li>
+<li><strong>Setup is five pages, and it shows you your four menus</strong> — Setup now has five pages: the permission, your first tap, <strong>Four keys, four menus</strong>, <strong>Make it yours</strong>, and the question about usage counts. The new page draws the bottom-left corner of your keyboard with the four keys lit, and under it the four menus in the same order. Tap a key and its menu is ticked. Swipe shot, Arrow keys and Key shot are no longer Setup pages: they are lessons in <strong>Discover</strong>, and Rayto reminds you of them with a tip. The key a menu opens with is chosen in Settings.</li>
+<li><strong>Three new tips, two new lessons</strong> — after a while Rayto reminds you of three more things, one tip at a time: <strong>Key shot</strong>, the <strong>F keys</strong> and the <strong>Hyper key</strong>. Each tip has <strong>Show me</strong>, which opens its lesson. <strong>F keys</strong> and <strong>Hyper key</strong> are new lessons in <strong>Discover</strong>. The F keys&#x27; tip and lesson show each F key over the key of the same menu. A tip never comes for something you already use, or for something you switched off in Settings.</li>
+<li><strong>The Rayto film on Setup&#x27;s first page</strong> — the first page of Setup plays the Rayto film, from the key going down to the page a swipe opens, without sound. With Reduce Motion switched on it shows a still picture.</li>
+<li><strong>Setup asks about usage counts on a page of its own</strong> — Setup&#x27;s last page asks one thing and says why: your counts help decide what Rayto gets next. Its picture shows an example day. <strong>See what is sent</strong> shows the whole list. <strong>Not now</strong> and <strong>Share counts</strong> are two equal buttons, and nothing is counted until you press <strong>Share counts</strong>.</li>
+<li><strong>The Hyper key lesson can switch the Hyper key on</strong> — the page says what a Hyper key is (one key for ⌃⌥⇧⌘ held together), its card carries the switch, and says what it changes. The tip about the Hyper key says what such a key is, and now also comes when the key is off.</li>
+<li><strong>Caps Lock looks like Caps Lock in the lesson&#x27;s film</strong> — wider, with its light. The light stays dark, as on the real key while it is the Hyper key.</li>
+<li><strong>The Alternates lesson names the quick double tap</strong> — a double tap of the menu&#x27;s key opens the menu with the alternatives on.</li>
+<li><strong>The centre keeps its face when the alternatives show</strong> — the centre no longer splits into its glyph and the ⌥ Option sign. The pills&#x27; flip alone shows that the alternatives are up.</li>
+<li><strong>Setup offers Launch at login</strong> — the page <strong>Make it yours</strong> has a switch, <strong>Launch at login</strong>, and it is on when you first set Rayto up. With it your menus are there after a restart. Switch it off on that page, or later in Settings.</li>
+<li><strong>The anonymous usage counts now ask first</strong> — Rayto counts nothing until you press <strong>Share counts</strong> on Setup&#x27;s last page, or switch on <strong>Share anonymous usage counts</strong> in Settings. If you never switched it on, it is now off, and what was counted on your Mac is deleted.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.36.zip" length="14024609" type="application/octet-stream" sparkle:edSignature="uo4waTOrbopWFje3Nbr9ezM5WIAbvAj09HHsR5seC7Moi96NrJgDgpRyDpUZpSpViZVCxfr9aHOjmYvP7oWeAA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.36-0.18.35.delta" sparkle:deltaFrom="0.18.35" length="3370174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Tp0y5xTt1H7FtAC84xqwb5F2ED/UhzQiraY2BPIJQW2uLNLrsdUvREppiskCDdydqjAlKFe1kP4ul3vVqCWACg=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.36-0.18.34.delta" sparkle:deltaFrom="0.18.34" length="5256522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WxT/OPjWWVVlNiOi1tedxEJp2aN7g39ITWicdM9vwPnfC8JusVW+bEYWW4EebLZvS9KsbBaQVggtirYQaL3wCg=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.36-0.18.33.delta" sparkle:deltaFrom="0.18.33" length="5265870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cO9O5TrnjVjPgIuX6gKIXn35mgjEX50YIICFbvxWQV3pterisCj+z7jy6NhM7+VYpigGEbm46kqo215f0ORHDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.36-0.18.32.delta" sparkle:deltaFrom="0.18.32" length="5376386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="jN9xgyhQdJiM29UiVk05f0efravGHLSuvgPT6CZg+luXiwfToksagt/f57MaAl0c28cxecISQx50AwImD708DA=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.36-0.18.31.delta" sparkle:deltaFrom="0.18.31" length="5353802" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yOWI8Sf1s4fer1HsZAjIltNtO6VwlCbAld/O2jf4MDPJwTXPshSLq3nX2YLd5Wwqs3o2Vxg1AEIsu44BKNAjDQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.18.35</title>
             <pubDate>Mon, 14 Dec 2026 13:57:50 +0100</pubDate>
             <sparkle:version>0.18.35</sparkle:version>
@@ -52,27 +86,6 @@
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.34-0.18.31.delta" sparkle:deltaFrom="0.18.31" length="1761294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DMoePvym8yCFHe+pj0sdbMnaNTkFSBIAxXiHDJAoI1flTSwzuKnKOCbhmCyp0nvxNnQb1J/KH00tD+FwFsAyAQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.34-0.18.30.delta" sparkle:deltaFrom="0.18.30" length="1876070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HWTfMOr9TEhBQWSVfJfZAYZpXw1pAOKNiZGaI6sSxCXkVlXH4/kGyfd5FGP0G0OrSS9udamyncTazGTslhmiAQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.34-0.18.29.delta" sparkle:deltaFrom="0.18.29" length="1877442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="09M07kssny+iIJz6aTwzkea1SI2JfNj1+PQrdmfQqEBbtlxM2+poEOoLZJhOm6dGmPNDvbmNVkbVFtra1Qb5Aw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.18.33</title>
-            <pubDate>Sat, 28 Nov 2026 13:45:40 +0100</pubDate>
-            <sparkle:version>0.18.33</sparkle:version>
-            <sparkle:shortVersionString>0.18.33</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What's new in 0.18.33</h2>
-<ul>
-<li><strong>New: anonymous usage counts</strong> — once a day Rayto sends a few counts about how it is used: how often a menu opens and with which key, how pills are fired, whether folders, layers, dials and second actions are used, how far Setup got, and the versions of Rayto and macOS. Never pill names, apps, websites or text. It is on by default. Switch it off in Settings with <strong>Share anonymous usage counts</strong>, which also deletes what was counted on your Mac.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.33.zip" length="12490540" type="application/octet-stream" sparkle:edSignature="AzDWGXfMynoeZZWMkE4vpGOlzs1PWE0SHqSrt6KNhrCkPGXCVwdkE7iLGeiR4xdYVhhgmbxucBhqa+wPFMxoCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.33-0.18.32.delta" sparkle:deltaFrom="0.18.32" length="1684558" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mD6hP1Hea71QdAIlh2KzXG0xiD0+2+Xak6QJqeoqypKGs5zTxmhwTplAlRFKUwMcmTL5Zo7/1URILd6wE1DpCQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.33-0.18.31.delta" sparkle:deltaFrom="0.18.31" length="1686510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="VNKDQFF+NGgyz5VpLLf2Fw3kxoyvQTuSAbmYS01bXfpw+rHz8lmr6rXCTZSK5tIZv1JEJ9KHjbBArIg55mU3Aw=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.33-0.18.30.delta" sparkle:deltaFrom="0.18.30" length="1810386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TFd5rFqTvHQnHvKPA8rufgH45f7iybSIctMxNWYDbtm3ZdPEGw6nKKrIWCSRcugIREeOLToyGiw2UuiqBoTDAg=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.33-0.18.29.delta" sparkle:deltaFrom="0.18.29" length="1861174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kGPb6ECOB0GLjUTv5aidOo9NFnaERK1SJeH1KGyse9oCa947EWRZ/PqLIrKMyyOpEqMEWL3qNlntmSyDIUgmDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.33-0.18.28.delta" sparkle:deltaFrom="0.18.28" length="1851682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XGfR/oFY9DVEhWZbBrS7CeXPaNmwhD+JwEzPQUesZ4SLltuwQPbAg5TsKspTkNgH7QC3kHuOlVL1MG70TC1MAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
