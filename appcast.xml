@@ -3,6 +3,28 @@
     <channel>
         <title>Rayto</title>
         <item>
+            <title>0.18.41</title>
+            <pubDate>Thu, 17 Dec 2026 18:14:00 +0100</pubDate>
+            <sparkle:version>0.18.41</sparkle:version>
+            <sparkle:shortVersionString>0.18.41</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's new in 0.18.41</h2>
+<ul>
+<li><strong>Hold a key as long as you like before a swipe shot</strong> — while ⌘ Command or another menu key is held, a swipe shot works at any moment. Before, the swipe had to start within 0.4 seconds of the press.</li>
+<li><strong>Swipe shots with a mouse stop at the folder</strong> — with a mouse, a swipe shot at a folder now stops the pointer at the folder&#x27;s centre, as it does on the trackpad. The pointer is yours again as soon as the mouse rests.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.41.zip" length="14164893" type="application/octet-stream" sparkle:edSignature="wyiJliewu845fNU8kSZMaRxw0JzGuz6V54NiEIP1yxtj67/YXzQDmqyVfqpIbLP3yH40pEsHPYBp5BlQytCGBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="1298386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x/pAe5Ceb3Eg9YSH3EJFYIZPRmxjDcXsZ7627U3rCusJOZcuq6NC4F9w9e6PDhZKmaOj/zhjlJ7zJUjMTLCBBQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="2019842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P4DKQjqPNejFh8DiymFRxeIdZXmoFxFnE8paZh00IPk+hO3tXlvNZ/Jl+lem5izJjENDP8ZJ2fMP8khrrIlgBQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="2213410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qL7Mfj3FPvYaHm0xqU/OjW9HIX9WNxnMX7hz3vzaO+ieD/dL7Dm+F+ke5Jv70JKQh/BOSZV73n+AFaAS2NrnBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="2363606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XfyL0XDX6PYKQr3y2YJPkrFxI3FtBCwU2lIX2TzzH2F5Nem4oGjiwa6efqtHDuLpIZZ4grp2cDlRPJzhzVTvDg=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2744118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AUFm85VIi8oQhX3eqqxtbssVrNIkOsn3UUNxo8Mm+jtt6nVPwBP1UdQL1FOnrOHdf5NsFFgzmERcSOwhLE6QBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.18.40</title>
             <pubDate>Thu, 17 Dec 2026 16:05:07 +0100</pubDate>
             <sparkle:version>0.18.40</sparkle:version>
@@ -57,27 +79,6 @@
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.39-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2319482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mAXTkH8gihwjldSyvESCgRQ6bKOeqa2n5weN1UgL8LrkhKU9D86o2Rr5GC6RYKgb8EgAslPZzKOT2Mnofg+8DQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.39-0.18.35.delta" sparkle:deltaFrom="0.18.35" length="3728002" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yfec9HNTFyUpOItl95jH95aprD7ggw9hIvOs45GDAWssopCrV7rEDmEDm5dayHpVOWhcdi8q1oRflvY9XVEHAQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.39-0.18.34.delta" sparkle:deltaFrom="0.18.34" length="5458934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+foalFkr1JVU8k7FgsXi9ezeYrpbQL6W4cLEW7DKI0DTTf82vSEsvW2HmeHOgsPp+2O+ner81132v6jjjpz3Cw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.18.38</title>
-            <pubDate>Tue, 15 Dec 2026 22:12:29 +0100</pubDate>
-            <sparkle:version>0.18.38</sparkle:version>
-            <sparkle:shortVersionString>0.18.38</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What's new in 0.18.38</h2>
-<ul>
-<li><strong>A black ⌥ Option pill&#x27;s cut sits under its badge</strong> — a black pill showing its alternative had the round cut for its badge on the left, while the badge sat on the right. The cut is under the badge again.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.38.zip" length="14085098" type="application/octet-stream" sparkle:edSignature="v2UQJ9ILPNYHRNaesj1LfIRB+BKqDrvQtHqLN9pOQnOVWB+pdBAwRg06Ktnzeur67Xd+9qHIR73GARb8NJ3wCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.38-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="828510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6bYQOdADDofhwXyhpoItX0CdrU7Hlwusb3B/Y/nVMCEDQ8XOK2chGH2A4/7M7EM1V+eXV5ts1UciokW5WR9RDA=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.38-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2142258" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="fxr0YzwYjRyMhn60UuybGHfoxcOIZ3eajV80eWpWpjodp3E90vfOxVfyT++KQVvuV1DMAtqwS6qk1N+BYVDNDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.38-0.18.35.delta" sparkle:deltaFrom="0.18.35" length="3580822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="TcDHZT57NEOeCeugmm72GQSb0VBhRon6Y1rPbKSssqIrVnKZBgZ4y8hEnUkah/pg7oE97RJbqG8U/WcQ0Kh+AA=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.38-0.18.34.delta" sparkle:deltaFrom="0.18.34" length="5390246" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="r7akb9jViWCKvthvpzWTf4O4/rmgwvi45XPvYyAHQnQTyu4sOFEKSmwB/tExA9rX4qcqIoliE50nBURGW73xDQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.38-0.18.33.delta" sparkle:deltaFrom="0.18.33" length="5427630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="I4kYmGFSoW7j8Si2jafUJpr3Rn1CZViTb3R3dXtae1EaQf5GmC5m1lY6bOMM/zMupD1+XgnRGH/hvvnFEr7FDQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
