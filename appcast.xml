@@ -3,6 +3,41 @@
     <channel>
         <title>Rayto</title>
         <item>
+            <title>0.18.43</title>
+            <pubDate>Tue, 22 Dec 2026 13:02:18 +0100</pubDate>
+            <sparkle:version>0.18.43</sparkle:version>
+            <sparkle:shortVersionString>0.18.43</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's new in 0.18.43</h2>
+<ul>
+<li><strong>Back up your whole setup</strong> — Settings › App › Backup saves your menus, pills, icons, Tray, Library and settings in one file. A backup is also made each day, and the last 7 are kept. <strong>Restore</strong> brings one back, after saving a copy of what you have now.</li>
+<li><strong>Make a folder inside a folder</strong> — hold a pill on the edge of another pill, now inside an open folder too. A white shape shrinks onto the pill while you hold. Let go early and your pill goes home. Pull it out before you let go and the new folder is undone.</li>
+<li><strong>A pill and its own alternative become a folder</strong> — hold one on the other, from any side. Move onto its middle to swap them, and back to undo the swap.</li>
+<li><strong>Undo after every delete</strong> — the message after deleting a pill, an alternative or a layer now has an <strong>Undo</strong> button.</li>
+<li><strong>A File pill can open the path you copied</strong> — in its editor, switch from <strong>Chosen file</strong> to <strong>Clipboard</strong>.</li>
+<li><strong>Small floating windows count</strong> — the Context and Window menus now act on a floating window on top, not on the window behind it.</li>
+<li><strong>Another app&#x27;s open menu is left alone</strong> — holding ⌥ Option in a right-click menu and moving the pointer no longer opens a RAYTO menu. A short message tells you why.</li>
+<li><strong>Swipe shots hold better</strong> — a very fast swipe no longer slips past its folder, and the pointer now also stops at a folder inside a folder.</li>
+<li><strong>A quick key tap keeps its menu open</strong> — the menu could close at once when your finger moved during the tap.</li>
+<li><strong>An alternative above an empty spot in a folder</strong> can be moved and deleted again, and no &quot;?&quot; pill flashes when you press ⌥ Option.</li>
+<li><strong>Setup no longer blocks System Settings</strong> — the Welcome window now goes behind other windows, so you can see the Accessibility switch you need.</li>
+<li><strong>The pointer trail</strong> — a soft line follows your pointer while a menu is open. It is now on for new users. If yours is off, RAYTO asks you once whether you want it, and shows you the switch in Settings.</li>
+<li><strong>The undo ✕ shows at once</strong> — point at a pill that is waiting to be undone, anywhere on it, and the red ✕ appears right away.</li>
+<li><strong>Fixed: RAYTO could quit during a screenshot</strong>, and could freeze for some seconds right after the Mac woke up.</li>
+<li><strong>Usage counts, if you share them, say more</strong> — like how you open a menu and how you pick a pill. <strong>See what is sent</strong> lists everything, and Setup now asks you first whether to share.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.43.zip" length="11194595" type="application/octet-stream" sparkle:edSignature="v49NNaFsY9h41jPKUS5vFl6AMfpfWZRMa8nVFpZyezxvMYPK49OaweC9V7foxDnR/fEKYUulZfxjszagolFPDw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.42.delta" sparkle:deltaFrom="0.18.42" length="2766530" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3mxQHCw5FAKPyYCGb1oKf3hK0G5RTwOM+Z2Vlaxa6PgLJ/uNfqJjKyWXaVeq/ALystb3ZwXDA2kFRB4iw19aCQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.41.delta" sparkle:deltaFrom="0.18.41" length="3094422" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/NW55jgRjc7nNYDl33SBaCvPEl2o47wv4z2eQbG6uIeDEs6u7bEzQ44BsSJKpmKESMP3eBf5lAC9e/nSX+OcAw=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="3111994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m4eKnKfMxXl8u3Lc79ImUzJNi5U2IWnSGq940OJA+733eXSWMpzcVOQUdlilg5x2DQRzrbtunKGjE9uDPs+PDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="3223018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z2Yrf/rq1/WIhTWa/gW82RAkZmMjBwsjQdPbrrVSFU67UsCEkWHku9XBCpkyR6mVLwxG5+4ttX0o7G0w8AxmCA=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="3263294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kPJNu4qcc+hffZcaMcOdRv2VyPgEKDoyK681En9JFqIvef7D2myX/DPQlbEkZ+G1mTVkBw4kDNOrVqZavYR7AA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.18.42</title>
             <pubDate>Fri, 18 Dec 2026 17:36:12 +0100</pubDate>
             <sparkle:version>0.18.42</sparkle:version>
@@ -48,31 +83,6 @@
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="2213410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qL7Mfj3FPvYaHm0xqU/OjW9HIX9WNxnMX7hz3vzaO+ieD/dL7Dm+F+ke5Jv70JKQh/BOSZV73n+AFaAS2NrnBw=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="2363606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XfyL0XDX6PYKQr3y2YJPkrFxI3FtBCwU2lIX2TzzH2F5Nem4oGjiwa6efqtHDuLpIZZ4grp2cDlRPJzhzVTvDg=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2744118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AUFm85VIi8oQhX3eqqxtbssVrNIkOsn3UUNxo8Mm+jtt6nVPwBP1UdQL1FOnrOHdf5NsFFgzmERcSOwhLE6QBA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.18.40</title>
-            <pubDate>Thu, 17 Dec 2026 16:05:07 +0100</pubDate>
-            <sparkle:version>0.18.40</sparkle:version>
-            <sparkle:shortVersionString>0.18.40</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What's new in 0.18.40</h2>
-<ul>
-<li><strong>Swipes work with the pointer on the screen edge</strong> — when the pointer already touches an edge, a quick swipe toward that edge now fires the pill it points at. Before, macOS held the pointer still there, so the swipe read as no movement and opened the wrong pill or nothing.</li>
-<li><strong>Ignored apps stop only the single keys</strong> — in an ignored app a tap or swipe of a single key, and the F keys, open nothing, and the F keys reach the app. Caps Lock + key, your keyboard shortcuts and the trackpad still open your menus there.</li>
-<li><strong>Ignored apps in the side panel</strong> — the Open tab&#x27;s last card lists the apps where no menu opens, by name and icon. Add App… picks one, Remove takes it off. For a game, a Windows app or a video call, where your keys have jobs of their own.</li>
-<li><strong>No more faint ghost of the menu</strong> — every 25 seconds Rayto quietly draws the menu to keep its first open fast. It used to draw it full size in the middle of your screen, faint enough to miss but not always. Now it is a tiny dot in the screen&#x27;s corner.</li>
-<li><strong>A refused menu no longer blocks the next ones</strong> — a key tapped over an ignored app could leave Rayto thinking you were still in it, so taps over other apps opened nothing until you tapped ⌥ Option.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.40.zip" length="14160710" type="application/octet-stream" sparkle:edSignature="XssTxvyRpbciXqKX+YYyV/sLwi0GdriFmyICS2YBll9Sf3DP70KEZkKIdlrb4jEv+lo+X+cb9BhVSQlaA7ElCA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.40-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="1948446" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ErbhMoWEpO9nE9ZvZSGjNUhHM+oNt9sjgTBW8nkUPKYkU1o30X230dgrqdH8uD/CF2AjegjRJCawFNcfGt8nDQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.40-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="2196134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QtdshVKjZYC3JoILZSTlMBsPH+doRGOcMmxaUio4P4FK05nGFgVm497vq/9b8rpyUhepf6G6QWm3q88z5zalAQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.40-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="2310842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PXdkWDu9v/nTUZGcMSXLl63RTLrWgB9AdY/4yOXoHnzhNoSmtpKHgUJ4tNNoo993+LAAZGG9DNAQZ6rn4fu2Dg=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.40-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2740578" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6XkZYqUpyYwyQroNnay3w5AG7VAdJk31sB+9WrEsRHgEof5xNqj+nHdCWkGe3cDaCCPL9UuqCu3xxHpYbuRjAw=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.40-0.18.35.delta" sparkle:deltaFrom="0.18.35" length="3975758" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dJBzl7v/BZdQXJYgR/BWhMUaQujcp85fqgQlPCx3aSqCiUATxE0hiGiaK9HHnZpnD1NP5dTFi4Z1qDYVje7BDw=="/>
             </sparkle:deltas>
         </item>
     </channel>
