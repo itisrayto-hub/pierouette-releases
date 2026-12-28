@@ -3,6 +3,66 @@
     <channel>
         <title>Rayto</title>
         <item>
+            <title>0.18.44</title>
+            <pubDate>Mon, 28 Dec 2026 18:43:27 +0100</pubDate>
+            <sparkle:version>0.18.44</sparkle:version>
+            <sparkle:shortVersionString>0.18.44</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's new in 0.18.44</h2>
+<ul>
+<li><strong>Edit Pill opens faster</strong> — the Edit Pill window now appears about half a second sooner. Before, it stayed invisible for that long after it was ready. Its shadow now fades in with it.</li>
+<li><strong>Stack pills behind a pill</strong> — up to 7 pills can now share one place in a menu. Point at the pill and swipe up or down with two fingers, or turn the mouse wheel, to flip through them. To build one, right-click a pill and click the stack button in its corner. A pill you delete there waits in the Pill Library&#x27;s History, and its message has Undo.</li>
+<li><strong>Seven stacks to start with</strong> — if you are new to RAYTO, the Window menu now has stacks ready. Swipe on Left Half for Left Third and Left Two Thirds, on a corner for its sixth, and on Fill Screen for Put Back. If you already use RAYTO, your menus stay as they are.</li>
+<li><strong>A lesson for stacks</strong> — if you already use RAYTO, a page opens once after this update and shows you the new feature. A short film shows how a stack turns, then you try it on a practice menu where nothing real happens. One stack has a pulsing blue ring there, so you see where to swipe. If you are new, the lesson is part of the welcome pages. You find it again in Settings › Discover. If you skip it in the welcome pages, a tip tells you about it after 15 menu opens, just once. If you have swiped through stacks in three menus before that, the tip stays away.</li>
+<li><strong>Edit stack stands in front inside a folder</strong> — when you edit a stack in an open folder, or swipe through it with two fingers, the folder&#x27;s other pills now fade and blur behind it, just like on the main menu.</li>
+<li><strong>Drag from the Pill Library into a stack</strong> — with Edit stack open, drag a pill from the Pill Library onto the stack. The blue frame shows where it will land.</li>
+<li><strong>Cancel in Edit stack</strong> — a new Cancel button puts the stack back as it was when you opened Edit stack. ⎋ Escape does the same. Before, ⎋ Escape kept your changes.</li>
+<li><strong>Edit stack&#x27;s buttons work like arrange mode</strong> — a pill in the stack now shows its corner buttons only when you point at it: the trash can top left, the pencil top right, the pin bottom right. Click the pencil to edit the pill. A click on the pill itself no longer does.</li>
+<li><strong>White dots beside a stack</strong> — the dots that show which pill of a stack is in front are now white. Before, they were black.</li>
+<li><strong>A pin picks the first pill of a stack</strong> — in Edit stack, click the pin on a pill to make it the one that shows when the menu opens. Before, this button was a star.</li>
+<li><strong>Edit stack asks before it deletes</strong> — the trash can on a pill in a stack now asks first, with Cancel and Delete, as everywhere else.</li>
+<li><strong>Answer the delete question with a key</strong> — press ⎋ Escape for Cancel or ⌘ Command + Return for Delete. Both keys are shown on the buttons. The menu stays open.</li>
+<li><strong>The corner buttons fade in</strong> — in arrange mode, the trash can, the pencil and the stack button now grow in softly when you point at a pill, and fade out when you leave it. Before, they appeared all at once.</li>
+<li><strong>A red trash can deletes</strong> — the delete button in a pill&#x27;s corner is now a white trash can on a red circle, on every pill.</li>
+<li><strong>A quick key press no longer closes the menu behind a folder</strong> — when you opened a folder while the menu&#x27;s key was down and let go quickly, the whole menu could close. The folder now stays open.</li>
+<li><strong>The menu always opens the same way</strong> — now and then the pills around the center came in from the outside when the menu opened. That happened when you opened the menu while RAYTO was getting its menus ready in the background. Now every opening looks the same.</li>
+<li><strong>The notch shows what you triggered</strong> — when an action runs, the notch grows for a moment and shows the pill and its name. On a screen without a notch, the same shape drops from the top edge. You can turn it off in Settings › Fire a pill › Name in the notch.</li>
+<li><strong>The name at the notch stays clear</strong> — when you open a menu while the notch still shows a name, the blur no longer lies over it. Before, it made the name grey. When the notch closes, the pill and its name now fade out before they reach its edge.</li>
+<li><strong>Nothing is typed into the wrong app</strong> — when a pill&#x27;s keys or text are meant for an app that is not on your Mac, RAYTO now tells you so. Before, they went to whatever app was in front.</li>
+<li><strong>Swipe down for the next layer</strong> — with two fingers on the center of a menu, down now brings the next layer and up the one before. It was the other way round. Stacks turn the same way.</li>
+<li><strong>Layers go round in a loop</strong> — after the last layer comes the first one again, in both directions.</li>
+<li><strong>The layer&#x27;s number sits in the center</strong> — on any layer but the first one shown, the center icon moves to the left and the layer&#x27;s number stands beside it. An open folder shows its layer the same way. The name stays above the center, now without the number.</li>
+<li><strong>Quick layer swipes</strong> — swipe as fast as you like with two fingers on the center of a menu. Each new swipe now counts at once. Before, RAYTO ignored your fingers for a third of a second after every layer.</li>
+<li><strong>No extra line when the menu moves</strong> — opening a folder inside a folder moves the whole menu, and your pointer with it. The pointer trail is no longer drawn during that move, in either direction. The trail of your own swipe moves along and fades out smoothly.</li>
+<li><strong>Layers inside folders</strong> — a folder can now hold layers, just like a menu. In arrange mode, open a folder and use the row <strong>1 2 3 +</strong> below it to add, name and switch its layers. In the open menu, press a layer&#x27;s key or swipe with two fingers on the folder&#x27;s center. A folder always opens on its start layer.</li>
+<li><strong>Folders work the same at every level</strong> — in arrange mode, everything you can do on the main menu now works inside every folder, up to 8 levels deep. Hold a pill on a folder to go in with it, move pills between levels, and make new folders. Alternatives that are folders work too. Opening a folder sounds the same at every level.</li>
+<li><strong>Click a folder to go inside</strong> — in arrange mode, a click on a folder opens it, at every level. To edit a pill, point at it and click the new pencil in its top right corner. A click on the pill itself no longer opens Edit Pill.</li>
+<li><strong>A right-click on a pill opens arrange mode</strong> — the pill shows its buttons at once: the trash can, the pencil and the stack button. A pill with a note also has a blue info button there, which opens the note. Before, a right-click opened a small view for that one pill.</li>
+<li><strong>No stray dots beside a pill</strong> — resting the pointer on a pill such as Close Window no longer shows small dots next to it.</li>
+<li><strong>Deeper folders look right in arrange mode</strong> — the line to the folder you came from now stays visible at every level, and no extra black circle is left behind.</li>
+<li><strong>Swipe shots go straight at the screen edge</strong> — when you swipe toward an edge, the confirmation goes straight there. It no longer slides sideways when your finger drifts a little.</li>
+<li><strong>Your pointer is left alone during a swipe shot</strong> — RAYTO no longer sets the pointer&#x27;s place while your hand is still swiping.</li>
+<li><strong>No red ✕ during a swipe shot</strong> — the pill no longer flashes the red cancel sign while it catches up with your pointer. Point at the waiting pill to see it, as before.</li>
+<li><strong>Delete any row of a pill</strong> — in Edit Pill, the first row can now be deleted like the others. The next row takes its place. A trash icon replaces the word Remove.</li>
+<li><strong>No accidental trigger after Edit Pill</strong> — when you close Edit Pill or Add Pill, the menu is closed too. Before, it came back under your pointer and could trigger a pill by itself. In arrange mode the menu still stays open.</li>
+<li><strong>Put Back remembers every window</strong> — the pill called Restore is now Put Back in the pill library. Each window returns to its own place, also when an app has several.</li>
+<li><strong>Three windows on top of each other</strong> — six new window pills in the pill library put a window in the top, middle or bottom third of the left or right half. Layout pills have two new splits for them, ½ + 3 and 3 + ½.</li>
+<li><strong>Clearer names for the third sizes</strong> — First Third and Last Third are now called Left Third and Right Third, and the two-thirds sizes follow. Pills you already have keep working and keep their name.</li>
+<li><strong>No false crash message</strong> — when your whole Mac crashes or loses power, RAYTO no longer says that it quit unexpectedly. If RAYTO itself crashes, it still asks you for a report.</li>
+<li><strong>No pill by accident after a swipe</strong> — swipe out of one menu, then tap the key of another while your hand moves back. The menu now just opens. Before, the pill on the opposite side could fire.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.44.zip" length="11721751" type="application/octet-stream" sparkle:edSignature="cGa7ISQzS+HpNcqafAyB6sOtM/lK1PpCnyHqFo14UT/CEBltMWk5ImcHsDd2m0G8FiAY7fgRJqeTPOl82ykiCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.44-0.18.43.delta" sparkle:deltaFrom="0.18.43" length="2936794" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LZz5TLiByki+P3/EVnnQd3dDYiDJb8F5VzDs49YFRhRFcpzxDf5kvYzC4Tv+q2Oo2gk10JzWDKXKHa1AAM6aBg=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.44-0.18.42.delta" sparkle:deltaFrom="0.18.42" length="3909318" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ztXi4hzdvsBqBt4HvMjNfcwTwOQLeWLOiMKPlHvG503COPUzhTggtiZ4m/yIF/aTP85wS7lxFS/EJNHxhfUuBQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.44-0.18.41.delta" sparkle:deltaFrom="0.18.41" length="4078622" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JZL2k5JXfwESwar8whdOL68CMsb+IwaKs41l6zKqUbXLWcaWj0prwDJmx5xnVUR6z6k8ZHmlRD1+zb1XeyOyBA=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.44-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="4086266" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+EkwQk48lX9Vm81d605AOoabz1bRyRzRnO+769JdbF+K0FZ+zczLCbyBKsviA77V7tZMs1zEU8+JZYoqMnesDw=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.44-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="4195306" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T2mwn7rsexPx1I0DzKrQfyI6VDn55qZ7hC+oPURDrKomhPIxr23iy2+4nMMPPNZJtIt5DDCzdp8x0zjHesGjAw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.18.43</title>
             <pubDate>Tue, 22 Dec 2026 13:02:18 +0100</pubDate>
             <sparkle:version>0.18.43</sparkle:version>
@@ -61,28 +121,6 @@
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="2927134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AcklY6OH/veU/bgEf7ky1jsmObgIpxzLNmpywqpUxdB9ZwsyACtRA0PtkMpFNTXyCRlwzT8vCXHxUBbbRD1uDA=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="3027190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yN6UqdxivnBKP1b5nYk/Sw0bZFjUn6i3a74pGEDi15t6ut1R+xk7oJ4PCyyHWwxmyiKJn0O3j55wGvP7GvKkAw=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="3180718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9WXqXbnKhFq12X+HfnqWlNbT6YsA8hMfWcO9aB0RYBDn/jCqVCjj+nd2RQsLR0/Ph1a6fQrxvL04KjO/B6/7Ag=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.18.41</title>
-            <pubDate>Thu, 17 Dec 2026 18:14:00 +0100</pubDate>
-            <sparkle:version>0.18.41</sparkle:version>
-            <sparkle:shortVersionString>0.18.41</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What's new in 0.18.41</h2>
-<ul>
-<li><strong>Hold a key as long as you like before a swipe shot</strong> — while ⌘ Command or another menu key is held, a swipe shot works at any moment. Before, the swipe had to start within 0.4 seconds of the press.</li>
-<li><strong>Swipe shots with a mouse stop at the folder</strong> — with a mouse, a swipe shot at a folder now stops the pointer at the folder&#x27;s centre, as it does on the trackpad. The pointer is yours again as soon as the mouse rests.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.41.zip" length="14164893" type="application/octet-stream" sparkle:edSignature="wyiJliewu845fNU8kSZMaRxw0JzGuz6V54NiEIP1yxtj67/YXzQDmqyVfqpIbLP3yH40pEsHPYBp5BlQytCGBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="1298386" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="x/pAe5Ceb3Eg9YSH3EJFYIZPRmxjDcXsZ7627U3rCusJOZcuq6NC4F9w9e6PDhZKmaOj/zhjlJ7zJUjMTLCBBQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="2019842" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="P4DKQjqPNejFh8DiymFRxeIdZXmoFxFnE8paZh00IPk+hO3tXlvNZ/Jl+lem5izJjENDP8ZJ2fMP8khrrIlgBQ=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="2213410" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qL7Mfj3FPvYaHm0xqU/OjW9HIX9WNxnMX7hz3vzaO+ieD/dL7Dm+F+ke5Jv70JKQh/BOSZV73n+AFaAS2NrnBw=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="2363606" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XfyL0XDX6PYKQr3y2YJPkrFxI3FtBCwU2lIX2TzzH2F5Nem4oGjiwa6efqtHDuLpIZZ4grp2cDlRPJzhzVTvDg=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.41-0.18.36.delta" sparkle:deltaFrom="0.18.36" length="2744118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AUFm85VIi8oQhX3eqqxtbssVrNIkOsn3UUNxo8Mm+jtt6nVPwBP1UdQL1FOnrOHdf5NsFFgzmERcSOwhLE6QBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
