@@ -3,6 +3,31 @@
     <channel>
         <title>Rayto</title>
         <item>
+            <title>0.18.45</title>
+            <pubDate>Tue, 29 Dec 2026 19:51:20 +0100</pubDate>
+            <sparkle:version>0.18.45</sparkle:version>
+            <sparkle:shortVersionString>0.18.45</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>What's new in 0.18.45</h2>
+<ul>
+<li><strong>The menu appears faster again</strong> — since 0.18.44 the menu came a tiny bit later each time you opened it. It is now as quick as before that update.</li>
+<li><strong>A link pill no longer freezes the closing menu</strong> — now and then, a pill that opens a link left the closing menu frozen for half a second. RAYTO asked macOS where the page opens at the same moment it showed the pill&#x27;s name, and the two blocked each other. RAYTO now asks in a way that cannot block the menu. Hidden work at every close is gone too, so each close is a little lighter.</li>
+<li><strong>A macro pill in a stack shows up without a hitch</strong> — a macro pill that wears an app&#x27;s icon and sits behind another pill made RAYTO fetch that icon the first time it showed, inside the open menu. RAYTO now loads it at launch with the others.</li>
+<li><strong>Flipping through a stack is smooth from the first flip</strong> — the first flip to an app pill in a stack made the menu freeze for a moment, because RAYTO fetched that app&#x27;s icon only then. RAYTO now loads the icons your pills show when it starts.</li>
+<li><strong>Firing a pill is smoother when you have many pills</strong> — every pill you fired made RAYTO refresh the hidden Pill Library. With a few hundred pills that made the closing menu stutter for a moment, and links and shortcuts started a moment later. The Pill Library now catches up while your menus are quiet.</li>
+</ul>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.45.zip" length="11801172" type="application/octet-stream" sparkle:edSignature="n5I3l/z1wj8oV/fhdDqypnpiTJmePGREiy7Ar1CaFLldTq0s84KkNPEgBQEb5wEBBJiyF6FURlhvtnjO5OxNDg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.45-0.18.44.delta" sparkle:deltaFrom="0.18.44" length="1304954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CJPmjkJ7skuDywJAtDex4464urHn+uWNzAMOFrV28nei39AZaipwi/E6wC6+X6lttDgak4hG4PlYSLHKN4qCCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.45-0.18.43.delta" sparkle:deltaFrom="0.18.43" length="3052462" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cZop5v6m41R6wanlRrW+L2edun0LHqGE4YSE8b0rk4OCkLsCtq6a1aLNSfTxO7F4DVIkz4eNJzzO1vMMqUCOBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.45-0.18.42.delta" sparkle:deltaFrom="0.18.42" length="4006926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1k7zblaLGAHz5LEodHckCZZveCrZgeejX5x3IOOZLlWjMRkgJqJhIm4QYERTvTpHwMFK/Y5UMqaqQi61U06HAQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.45-0.18.41.delta" sparkle:deltaFrom="0.18.41" length="4181682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DxJAjc9zqlsc4OOfiBw5aoWn287/LqgaJU7cnEw6GwjDOTfDfDgMdpsXxFRC65yvRZkRGb8GagLb+E2r3n0JDQ=="/>
+                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.45-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="4188818" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j7w6M8xLvvGCLEYc4HAGOIOAr9SJPFC4SgR4rgDpnbL7Ejs3fJ/ScXVAH4YSTVHJmc9kgP7wvr+7H49cQNe2CQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.18.44</title>
             <pubDate>Mon, 28 Dec 2026 18:43:27 +0100</pubDate>
             <sparkle:version>0.18.44</sparkle:version>
@@ -95,32 +120,6 @@
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="3111994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m4eKnKfMxXl8u3Lc79ImUzJNi5U2IWnSGq940OJA+733eXSWMpzcVOQUdlilg5x2DQRzrbtunKGjE9uDPs+PDQ=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="3223018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z2Yrf/rq1/WIhTWa/gW82RAkZmMjBwsjQdPbrrVSFU67UsCEkWHku9XBCpkyR6mVLwxG5+4ttX0o7G0w8AxmCA=="/>
                 <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.43-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="3263294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kPJNu4qcc+hffZcaMcOdRv2VyPgEKDoyK681En9JFqIvef7D2myX/DPQlbEkZ+G1mTVkBw4kDNOrVqZavYR7AA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.18.42</title>
-            <pubDate>Fri, 18 Dec 2026 17:36:12 +0100</pubDate>
-            <sparkle:version>0.18.42</sparkle:version>
-            <sparkle:shortVersionString>0.18.42</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>What's new in 0.18.42</h2>
-<ul>
-<li><strong>Settings are readable on any wallpaper</strong> — the cards in the Settings panel are solid black now, instead of glass, so their text stays clear on a light desktop.</li>
-<li><strong>The pointer trail waits for a real move</strong> — a small nudge or a slow, careful aim no longer draws a trail. When you move the pointer quickly, the trail fades in from where the move began.</li>
-<li><strong>The menu bar counts as the app in front</strong> — open a menu with the pointer on the menu bar and you get the front app&#x27;s pills, not Finder&#x27;s.</li>
-<li><strong>Per-app volume keeps your level</strong> — a volume you set for an app with a dial is no longer lost, which could play that app at full volume.</li>
-<li><strong>Macros can record Esc</strong> — a key-press step in a macro now records the Esc key.</li>
-<li><strong>The Pomodoro timer is gone</strong> — the two-finger swipe over an open menu no longer starts a Pomodoro, and the timer went with it: its switch in the App tab, its section in Settings › More and its bell in the Sounds list. Over the menu the swipe still turns a dial under the pointer and switches layers on the centre.</li>
-</ul>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto-0.18.42.zip" length="14282379" type="application/octet-stream" sparkle:edSignature="RUyQr6C3vongujsx4n8LrVp07TRzhNBV9AUmRW0FegcvhuQQxyRb8l/MwwPdzRw7XFmM4BGO92vrdWCvaBEADg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.41.delta" sparkle:deltaFrom="0.18.41" length="2639602" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IkTwKgotqu1I5QQm6EAIRwT4qHWbVjLBhJsbjXx8KJJCIWkqL1d0ua32c+DfFdz7dBOdbdu+wvFu2tMUPkzGAA=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.40.delta" sparkle:deltaFrom="0.18.40" length="2685934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZPNBK3m1VMMfEu7BGsGay24JzOiqoh8Xy2kD4JHUEoHOQX7CwenF4QyAZaWjx47IIvD8kqWSpQ8iaqiF1ni9Ag=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.39.delta" sparkle:deltaFrom="0.18.39" length="2927134" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AcklY6OH/veU/bgEf7ky1jsmObgIpxzLNmpywqpUxdB9ZwsyACtRA0PtkMpFNTXyCRlwzT8vCXHxUBbbRD1uDA=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.38.delta" sparkle:deltaFrom="0.18.38" length="3027190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976496" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yN6UqdxivnBKP1b5nYk/Sw0bZFjUn6i3a74pGEDi15t6ut1R+xk7oJ4PCyyHWwxmyiKJn0O3j55wGvP7GvKkAw=="/>
-                <enclosure url="https://raw.githubusercontent.com/itisrayto-hub/pierouette-releases/main/Rayto0.18.42-0.18.37.delta" sparkle:deltaFrom="0.18.37" length="3180718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9WXqXbnKhFq12X+HfnqWlNbT6YsA8hMfWcO9aB0RYBDn/jCqVCjj+nd2RQsLR0/Ph1a6fQrxvL04KjO/B6/7Ag=="/>
             </sparkle:deltas>
         </item>
     </channel>
